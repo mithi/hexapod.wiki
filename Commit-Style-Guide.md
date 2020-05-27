@@ -16,7 +16,7 @@
     - _(move)_ - moving functions to own module
     - _(split)_ - splitting a big function to a smaller functions
     - _(change)_ - reimplement the same thing
-    - _(improve style)_ - improve the readability of the code
+    - _(improve style)_ - improve the code readability  (example: removing duplication, destructuring)
 6. **test**: adding tests, refactoring test; no production code change
 7. **docs**: changes to documentation, ReadMe 
 8. **chore**: updating build tasks, package manager configs, etc; no production code change
