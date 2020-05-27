@@ -1,8 +1,13 @@
 1. **minor-feat**: a small enhancement
-    - (front) - changes in how the page looks, UI, css, etc
-    - (back) - small changes in functionality, new small utility functions
+    - (design) - changes in how the page looks, UI, css, etc
+    - (functional) - small changes in functionality, new small utility functions
 2. **major-feat**: - A large feature that's user facing
+    - (functional) - Adding new functionality for the app
+3. **optimization** (small, medium, large)
+    - Changing the app to remove redundancy or unnecessary calculations
+    - Improves speed of the app
 3. **fix**: a bug fix
+    - Fix something that is not working as expected
 4. **code-style**: 
     - (prettier) formatting, missing semi colons, etc
     - (comments) adding comments
