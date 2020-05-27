@@ -1,15 +1,15 @@
 1. minor-feat: a small enhancement
-  - (front) - changes in how the page looks, UI, css, etc
-  - (back) - small changes in functionality, new small utility functions
+    - (front) - changes in how the page looks, UI, css, etc
+    - (back) - small changes in functionality, new small utility functions
 2. major-feat - A large feature that's user facing
 3. fix: a bug fix
 4. docs: changes to documentation, ReadMe 
 5. code-style: 
-  - (prettier) formatting, missing semi colons, etc
-  - (comments) adding comments
+    - (prettier) formatting, missing semi colons, etc
+    - (comments) adding comments
 6. refactor: refactoring production code
-  - (rename) renaming variables, functions, modules
-  - (move) moving functions to own module
-  - (split) splitting a big function to a smaller functions
+    - (rename) renaming variables, functions, modules
+    - (move) moving functions to own module
+    - (split) splitting a big function to a smaller functions
 7. test: adding tests, refactoring test; no production code change
 8. chore: updating build tasks, package manager configs, etc; no production code change
