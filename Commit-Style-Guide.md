@@ -13,7 +13,7 @@
     - _(comments)_ adding comments
 5. **refactor**: refactoring production code
     - _(rename)_- renaming variables, functions, modules
-    - _(move)_ - moving functions to own module or rearranging relative positions of the functions on the same file
+    - _(move)_ - moving functions to own module or rearranging relative positions of the functions on the same file, rearrange blocks of code
     - _(split)_ - splitting a big function to a smaller functions
     - _(change)_ - reimplement the same thing
     - _(improve style)_ - improve the code readability  (example: removing duplication, destructuring)
