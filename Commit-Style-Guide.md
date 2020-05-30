@@ -1,7 +1,8 @@
 1. **breaking api-change**
     - rename: change name of public functions
     - change parameters: change parameters of class constructors of functions
-    - change functionality of existing function names
+    - change functionality of existing function
+    - change return type of existing functions
 2. **major-feat** - A large feature that's user facing
     - _(functional)_ - Adding new functionality for the app
 3. **minor-feat** a small enhancement
