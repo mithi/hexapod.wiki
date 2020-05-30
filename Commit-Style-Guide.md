@@ -12,7 +12,7 @@
     - Improves speed of the app
 5. **fix** a bug fix
     - Fix something that is not working as expected
-6. **code-style** 
+6. **prettify** 
     - _prettier_ format, add missing semi colons, etc
     - _comments_ add comments
 7. **refactor** refactoring production code
