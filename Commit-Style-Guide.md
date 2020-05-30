@@ -1,3 +1,6 @@
+1. **breaking api-change**
+    - rename: change name of public functions
+    - parameters: change parameters of class constructors of functions
 1. **minor-feat** a small enhancement
     - _(design)_ - changes in how the page looks, UI, css, etc
     - _(functional)_ - small changes in functionality, new small utility functions
@@ -13,8 +16,9 @@
     - _comments_ add comments
 5. **refactor** refactoring production code
     - _remove_- remove unused code
-    - _rename_- rename variables, functions, modules
-    - _move_ - move functions to own module or rearranging relative positions of the functions on the same file, rearrange blocks of code
+    - _rename_- rename private variables, functions, modules
+    - _move_ - move functions to own module or rearranging relative positions of the functions on the same file,
+rearrange blocks of code
     - _split_ - splitting a big function to a smaller functions
     - _reimplement_ - reimplement the same thing
     - _improve style_ - improve the code readability  (example: removing duplication, destructuring)
