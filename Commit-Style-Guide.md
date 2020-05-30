@@ -1,20 +1,20 @@
 1. **breaking api-change**
     - rename: change name of public functions
     - parameters: change parameters of class constructors of functions
-1. **minor-feat** a small enhancement
-    - _(design)_ - changes in how the page looks, UI, css, etc
-    - _(functional)_ - small changes in functionality, new small utility functions
 2. **major-feat** - A large feature that's user facing
     - _(functional)_ - Adding new functionality for the app
-3. **optimization** (small, medium, large)
+3. **minor-feat** a small enhancement
+    - _(design)_ - changes in how the page looks, UI, css, etc
+    - _(functional)_ - small changes in functionality, new small utility functions
+4. **optimization** (small, medium, large)
     - Changing the app to remove redundancy or unnecessary calculations
     - Improves speed of the app
-3. **fix** a bug fix
+5. **fix** a bug fix
     - Fix something that is not working as expected
-4. **code-style** 
+6. **code-style** 
     - _prettier_ format, add missing semi colons, etc
     - _comments_ add comments
-5. **refactor** refactoring production code
+7. **refactor** refactoring production code
     - _remove_- remove unused code
     - _rename_- rename private variables, functions, modules
     - _move_ - move functions to own module or rearranging relative positions of the functions on the same file,
