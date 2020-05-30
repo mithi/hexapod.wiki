@@ -1,23 +1,23 @@
-1. **minor-feat**: a small enhancement
+1. **minor-feat** a small enhancement
     - _(design)_ - changes in how the page looks, UI, css, etc
     - _(functional)_ - small changes in functionality, new small utility functions
-2. **major-feat**: - A large feature that's user facing
+2. **major-feat** - A large feature that's user facing
     - _(functional)_ - Adding new functionality for the app
 3. **optimization** (small, medium, large)
     - Changing the app to remove redundancy or unnecessary calculations
     - Improves speed of the app
-3. **fix**: a bug fix
+3. **fix** a bug fix
     - Fix something that is not working as expected
-4. **code-style**: 
+4. **code-style** 
     - _prettier_ format, add missing semi colons, etc
     - _comments_ add comments
-5. **refactor**: refactoring production code
+5. **refactor** refactoring production code
     - _remove_- remove unused code
     - _rename_- rename variables, functions, modules
     - _move_ - move functions to own module or rearranging relative positions of the functions on the same file, rearrange blocks of code
     - _split_ - splitting a big function to a smaller functions
     - _reimplement_ - reimplement the same thing
     - _improve style_ - improve the code readability  (example: removing duplication, destructuring)
-6. **test**: adding tests, refactoring test; no production code change
-7. **docs**: changes to documentation, ReadMe 
-8. **chore**: updating build tasks, package manager configs, etc; no production code change
+6. **test** adding tests, refactoring test; no production code change
+7. **docs** changes to documentation, ReadMe 
+8. **chore** updating build tasks, package manager configs, etc; no production code change
