@@ -2,10 +2,10 @@ This style guide is a work in progress. Suggestions are welcome.
 
 1. **breaking api**
 
-    - rename: change name of public functions
-    - change parameters: change parameters of class constructors of functions
-    - change functionality of existing function
-    - change return type of existing functions
+    - Rename public functions
+    - Change parameters of class constructors, methods functions
+    - Change return type of existing functions
+    - Change functionality of existing function
     - Removing existing properties of objects
 
 2. **major-feat** - A large feature that's user facing
@@ -17,7 +17,7 @@ This style guide is a work in progress. Suggestions are welcome.
 
 4. **prettier** 
     - Fix formatting for consistency, add missing semi colons, etc
-    - Ass comments within functions (not module or function docstring)
+    - Add comments within functions (not module or function docstring)
 
 5. **refactor** refactoring production code, must start with these verbs
     - Remove unused code
