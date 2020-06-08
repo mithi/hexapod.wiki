@@ -39,7 +39,7 @@ This style guide is a work in progress. Suggestions are welcome.
 8. **test** adding tests, refactoring test; no production code change
 
 9. **docs** 
-  - changes to documentation README
-  - Writing docstrings or descriptions of modules, classes, functions, or methods
+    - changes to documentation README
+    - Writing docstrings or descriptions of modules, classes, functions, or methods
 
 10. **chore** updating build tasks, package manager configs, etc; no production code change
