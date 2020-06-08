@@ -1,42 +1,39 @@
-Getting the code
-----------------
+# Getting the code
 
 [Visual Git Reference](http://marklodato.github.io/visual-git-guide/index-en.html)
 
  - Fork the `mithi/hexapod` repository to your own account using the fork button on the top-right of the GitHub page.
- - Clone your repository, ie.:
-   - If you use ssh: `git clone git@github.com:username/hexapod.git`
-   - If you use https: `git clone https://github.com/username/hexapod.git`
- - Make sure to move inside the directory ie.: `cd hexapod`
- - Add upstream, ie.:
-   - If you use ssh: `git remote add upstream git@github.com:mithi/hexapod.git`
-   - If you use https: `git remote add upstream https://github.com/mithi/hexapod.git`
+ - Clone your repository ie:
+   - `git clone git@github.com:username/hexapod.git`
+   - `git clone https://github.com/username/hexapod.git`
+ - Inside the directory, add upstream, ie:
+   - `git remote add upstream git@github.com:mithi/hexapod.git`
+   - `git remote add upstream https://github.com/mithi/hexapod.git`
 
-Working on the code
--------------------
+# Working on the code
 
- - Go to the master branch of your cloned repository: `git checkout master`
- - Create a branch: `git branch my-work`
- - Check out the branch: `git checkout my-work`
+ - `git checkout master`
+ - Create a branch: `git branch my-branch-name`
+ - Check out the branch: `git checkout my-branch-name`
  - Do your work and commit it to the branch
  - Make smaller commits rather than larger and don't commit in one commit things that are not logically connected
- - You can push your work to GitHub as often as you like: `git push origin my-work`
+ - Squash commits it the commits are too small to prevent polluting the commit history
+ - You can push your work to GitHub as often as you like: `git push origin my-branch-name`
 
-Creating a pull request
------------------------
+# Creating a pull request
 
- - Make sure that you committed all the work to your `my-work` branch
+ - Make sure that you committed all the work to your `my-branch-name` branch
  - Update your branch from upstream one last time
- - Push all the patches to GitHub: `git push origin my-work`
+ - Push all the patches to GitHub: `git push origin my-branch-name`
  - Create a pull request against `mithi/hexapod` using the web interface in your account
  - If you have forgotten to get all the latest changes from upstream before pushing to your remote branch then you would see a message on github in the pull request about 'This branch is out-of-date with the base branch'. To fix, follow instructions on rebasing your local branch (below.) Then you have to force push to your remote branch ([Blog Link](https://blog.sensible.io/2012/10/09/git-to-force-put-or-not-to-force-push.html)): `git push origin my-work --force`
  - Wait for the request to be reviewed
- - If changes are requested, make the changes, commit them to your `my-work` branch, and push the new commits to GitHub: `git push origin my-work`
+ - If changes are requested, make the changes, commit them to your `my-branch-name` branch, and push the new commits to GitHub: `git push origin my-work`
+- Allow changes by maintainers to your pull request [how?](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/allowing-changes-to-a-pull-request-branch-created-from-a-fork)
  - Repeat until the request is merged (person merging should choose 'Rebase and Merge')
  - Delete the branch when merged `git branch -D my-work`
 
-Updating your repository with upstream changes
----------------------------------------------
+# Updating your repository with upstream changes
 
 If somebody else's (or yours) changes were merged to the main repo and you want your local repo to reflect them, do:
 
