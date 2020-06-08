@@ -30,8 +30,8 @@ This style guide is a work in progress. Suggestions are welcome.
     - See also: https://sourcemaking.com/refactoring/refactorings
 
 6. **optimization** (small, medium, large)
-    - Changing the app to remove redundancy or unnecessary calculations
-    - Improves speed of the app
+    - Remove redundancy or unnecessary calculations
+    - Modifications that improves speed of the app
 
 7. **fix** - a bug fix
     - Fix something that is not working as expected
