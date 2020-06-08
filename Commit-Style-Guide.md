@@ -19,7 +19,7 @@ This style guide is a work in progress. Suggestions are welcome.
     - Fix formatting for consistency, add missing semi colons, etc
     - Add comments within functions (not module or function docstring)
 
-5. **refactor** refactoring production code, must start with these verbs
+5. **refactor** refactoring production code, Recommended to use these verbs:
     - Remove unused code
     - Rename private variables, private functions and methods
     - Move functions to own module
