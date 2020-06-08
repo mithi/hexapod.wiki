@@ -1,6 +1,6 @@
 Thank you for wanting to contribute to this project! Ways you can help:
 
-1. **Work on an existing issue *feature request, bug, etc)**
+1. **Work on an existing issue feature request, bug, etc)**
     -  If you'd like to work on an [known issue](https://github.com/mithi/hexapod/issues?q=is%3Aissue+is%3Aopen+label%3Abug), comment that issue and how you'd fix it. It will gladly be assigned to you. For a start, you can look at issues with labels: **good first issue**, **low-hanging fruit**, **help wanted**, **bugs**, and **documentation**.
     - If you've worked on an issue not currently listed, provide steps to reproduce your bug and/or screenshots in an issue.
 
