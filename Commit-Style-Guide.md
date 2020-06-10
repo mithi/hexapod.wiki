@@ -1,4 +1,5 @@
-This style guide is a work in progress. Suggestions are welcome.
+# Prefixes for commits
+These prefixes for commits is a work in progress. Suggestions are welcome.
 
 1. **api-breaking**
 
