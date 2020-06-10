@@ -1,7 +1,7 @@
 Thank you for your interest in contributing to this project!
 All types of contributions are welcome, no matter how big or small.
 
-Contributions can be as small as it's fixing a typographical error in a comment,
+Contributions can be as small as it's fixing typographical errors in comments,
 or as large as completely changing the page design or even rewriting 
 modules to follow better software practices.
 
