@@ -7,10 +7,10 @@ Thank you for wanting to contribute to this project! Ways you can help:
     - Provide steps to reproduce your bug and/or screenshots in an issue. If you'd like to work on it, let me know your ideas on how to solve it. 
 
 3. **Suggest Idiomatic JS / React and best practices**
-    - This is my first time coding in Javascript and this is also my first react app, so I'm not that familiar with what's idiomatic and what's not. You can submit an issue, of what you think should be changed and give your rationale. 
+    - This is my first time coding in Javascript and this is also my first react app, so I'm not that familiar with what's idiomatic and what's not. You can submit an issue explaining what you think should be changed and give your rationale. 
 
 4. **Suggest ways to improving code quality**
-    - If you have ideas on how to make blocks of code more readable, I'd love to hear it. Let me know what function or class you want to modify, how you'd change it and why you think your way is better. 
+    - If you have ideas on how to make blocks of code more readable, I'd love to hear it. Let me know what function or class you want to modify, how you'd change it, and why you think your way is better. 
 
 5. **Improve User Interface / Experience Design**
    - The app isn't as responsive, how it looks on phones and could be better. The [450 line CSS file](https://github.com/mithi/hexapod/blob/master/src/index.css) is pretty crappy. If you're a UI master, revamping `index.css` is most welcome. 
