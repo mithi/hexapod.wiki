@@ -26,8 +26,4 @@ Thank you for wanting to contribute to this project! Ways you can help:
     - If you want to work on a particular feature, submit an issue explaining what this feature is about, and how you'd go about implementing it. If I think it's a great idea, a pull request of this feature from you will most likely get merged. 
 
 9. **None of the above**
-    - Whatever it is, I'd love to hear it. Go submit an issue, I'll check it out. 
-
-# Of course, you can always:
-# - [Buy Mithi a coffee ☕ ☕ ☕](https://ko-fi.com/minimithi) 
-# - Share this project to all your friends. Thanks! ❤️  
+    - Whatever it is, I'd love to hear it. Go submit an issue, I'll check it out.  
