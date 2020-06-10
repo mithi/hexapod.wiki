@@ -57,13 +57,9 @@ This style guide is a work in progress. Suggestions are welcome.
 ```
 feat: Summarize changes in around 50 characters or less
 
-More detailed explanatory text, only if necessary. Wrap it to 
-about 72 characters or so.
-
-Explain the problem that this commit is solving. Focus on why you
-are making this change as opposed to how (the code explains that).
-Write side effects or other unintuitive consequences of this
-change if any. 
+Only add a body if necessary. Explain the problem that this commit is solving. 
+Focus on why you are making this change as opposed to how (the code explains that).
+Write side effects or other unintuitive consequences of this change if any. 
 
  - Bullet points are okay, too
  - A hyphen or asterisk is used for the bullet
