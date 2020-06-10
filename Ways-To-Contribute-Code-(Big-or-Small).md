@@ -6,7 +6,7 @@ Thank you for wanting to contribute to this project! Ways you can help:
 2. **Report or work on bugs**
     - Provide steps to reproduce your bug and/or screenshots in an issue. If you'd like to work on it, let me know your ideas on how to solve it. 
 
-3. **Suggest Idiomatic JS / React and best practices**
+3. **Suggest Idiomatic Javascript / React and best practices**
     - This is my first time coding in Javascript and this is also my first react app, so I'm not that familiar with what's idiomatic and what's not. You can submit an issue explaining what you think should be changed and give your rationale. 
 
 4. **Suggest ways to improving code quality**
