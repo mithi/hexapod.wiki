@@ -2,10 +2,10 @@ Thank you for wanting to contribute to this project! Ways you can help:
 
 1. **Work on an existing issue feature request, bug, etc)**
     -  If you'd like to work on an [known issue](https://github.com/mithi/hexapod/issues?q=is%3Aissue+is%3Aopen+label%3Abug), comment that issue and how you'd fix it. It will gladly be assigned to you. For a start, you can look at issues with labels: **good first issue**, **low-hanging fruit**, **help wanted**, **bugs**, and **documentation**.
-    - If you've worked on an issue not currently listed, provide steps to reproduce your bug and/or screenshots in an issue.
+    - If you want on an issue not currently listed, provide steps to reproduce your bug and/or screenshots in an issue.
 
 2. **Suggest Idiomatic JS / React and best practices**
-    - This is my first time coding in Javascript and this is also my first react app, so I'm not that familiar with what's idiomatic and what's not. You can submit an issue, what you think should be changed and give your rationale. 
+    - This is my first time coding in Javascript and this is also my first react app, so I'm not that familiar with what's idiomatic and what's not. You can submit an issue, of what you think should be changed and give your rationale. 
 
 3. **Suggest ways to improving code quality**
     - If you have ideas on how to make blocks of code more readable, I'd love to hear it. Let me know what function or class you want to modify, how you'd change it and why you think your way is better. 
@@ -17,9 +17,9 @@ Thank you for wanting to contribute to this project! Ways you can help:
     - Adding new test cases for any module is always welcome!
 
 6. **Improve documentation**
+    - Improving the wording and fixing typographical errors are very much welcome
     - All modules, classes, and algorithms should have explanations included at the top of the page. Modules, and classes should explain what their single responsibility is, and what which of their properties and methods are publicly exposed. There are a few relatively complex algorithms here, like Inverse Kinematics, computing the orientation etc - a high level overview of how each works should be provided. [Issues on documentation](https://github.com/mithi/hexapod/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation)
-    - Improving the wording and fixing typographical errors are also welcome
-
+    
 7. **Implement your own awesome idea**
     - If you want to work on a particular feature, submit an issue explaining what this feature is about, and how you'd go about implementing it. If I think it's a great idea, a pull request of this feature from you will most likely get merged. 
 
