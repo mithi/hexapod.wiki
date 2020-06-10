@@ -28,4 +28,6 @@ Thank you for wanting to contribute to this project! Ways you can help:
 9. **None of the above**
     - Whatever it is, I'd love to hear it. Go submit an issue, I'll check it out. 
 
-# Of course, you can always [buy me a coffee ☕ ☕ ☕](https://ko-fi.com/minimithi) and share this project to all your friends. Thanks! ❤️  
+# Of course, you can always:
+# - [Buy Mithi a coffee ☕ ☕ ☕](https://ko-fi.com/minimithi) 
+# - Share this project to all your friends. Thanks! ❤️  
