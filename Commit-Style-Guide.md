@@ -1,12 +1,12 @@
 This style guide is a work in progress. Suggestions are welcome.
 
-1. **breaking api**
+1. **api-breaking**
 
     - Rename public functions
     - Change parameters of class constructors, methods functions
     - Change return type of existing functions
     - Change functionality of existing function
-    - Removing existing properties of objects
+    - Remove existing properties of objects
 
 2. **major-feat** - A large feature that's user facing
     - functional: Adding new functionality for the app
