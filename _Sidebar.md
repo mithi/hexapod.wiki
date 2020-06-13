@@ -1,1 +1,1 @@
-[Buying Mithi a coffee ☕ ☕ ☕](https://ko-fi.com/minimithi)
+[Buy Mithi a coffee ☕ ☕ ☕](https://ko-fi.com/minimithi)
