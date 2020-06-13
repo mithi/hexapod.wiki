@@ -1,7 +1,9 @@
+See also: [The 5-minute Guide to Contributing Code](https://github.com/mithi/hexapod/wiki/Contributing-Code:-A-simple-guide)
+
 Thank you for wanting to contribute to this project! Ways you can help:
 
 1. **Work on an existing issue (feature request, bug, etc)**
-    -  If you'd like to work on an [known issue](https://github.com/mithi/hexapod/issues?q=is%3Aissue+is%3Aopen+label%3Abug), comment that issue and how you'd fix it. It will gladly be assigned to you. For a start, you can look at issues with labels: **good first issue**, **low-hanging fruit**, **help wanted**, **bugs**, and **documentation**.
+    -  If you'd like to work on an [known issue](https://github.com/mithi/hexapod/issue), comment that issue and how you'd fix it. It will gladly be assigned to you. For a start, you can look at issues with labels: **good first issue**, **low-hanging fruit**, **help wanted**, **bugs**, and **documentation**.
 
 2. **Report or work on bugs**
     - Provide steps to reproduce your bug and/or screenshots in an issue. If you'd like to work on it, let me know your ideas on how to solve it. 
