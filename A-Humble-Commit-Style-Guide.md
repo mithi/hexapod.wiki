@@ -13,7 +13,7 @@ Consider starting the commit message with an applicable emoji:
 - ✅ :white_check_mark: when adding tests
 
 
-1. **api-breaking / change-behavior **
+1. **api-breaking / change-behavior**
 
     - Rename public functions
     - Change parameters of class constructors, methods functions
@@ -21,7 +21,7 @@ Consider starting the commit message with an applicable emoji:
     - Change functionality of existing function
     - Remove existing properties of objects
 
-2. **major-feat** - A large feature that's user facing
+2. **major-feat** a large feature that's user facing
     - functional: Adding new functionality for the app
 
 3. **minor-feat** a small enhancement
@@ -48,7 +48,7 @@ Consider starting the commit message with an applicable emoji:
     - Remove redundancy or unnecessary calculations
     - Modifications that improves speed of the app
 
-8. **fix** - a bug fix
+8. **fix** a bug fix
     - Fix something that is not working as expected
 
 9. **test** adding tests, refactoring test; no production code change
