@@ -68,3 +68,14 @@ Write side effects or other unintuitive consequences of this change if any.
 Resolves: #123
 See also: #456, #789
 ```
+
+Consider starting the commit message with an applicable emoji: 
+(taken from Atom contribution guide!)
+
+🎨 :art: when improving the format/structure of the code
+🐎 :racehorse: when improving performance
+📝 :memo: when writing docs
+🐛 :bug: when fixing a bug
+🔥 :fire: when removing code or files
+✅ :white_check_mark: when adding tests
+👕 :shirt: when removing linter warnings
