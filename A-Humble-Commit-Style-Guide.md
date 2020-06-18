@@ -1,7 +1,19 @@
 # Prefixes for commits
 These prefixes for commits is a work in progress. Suggestions are welcome.
 
-1. **api-breaking**
+## Commit Emojis!
+Consider starting the commit message with an applicable emoji: 
+(taken from Atom contribution guide!)
+
+- 🎨 :art: when improving the format/structure of the code
+- 🐎 :racehorse: when improving performance
+- 📝 :memo: when writing docs
+- 🐛 :bug: when fixing a bug
+- 🔥 :fire: when removing code or files
+- ✅ :white_check_mark: when adding tests
+
+
+1. **api-breaking / change-behavior **
 
     - Rename public functions
     - Change parameters of class constructors, methods functions
@@ -13,14 +25,16 @@ These prefixes for commits is a work in progress. Suggestions are welcome.
     - functional: Adding new functionality for the app
 
 3. **minor-feat** a small enhancement
-    - design: changes in how the page looks, UI, css, etc
     - functional: Small changes in functionality, new small utility functions
 
-4. **prettier** 
+4. **page-design** 
+    - changes in how the page looks, UI, css, etc
+
+5. **prettier / format** 
     - Fix formatting for consistency, add missing semi colons, etc
     - Add comments within functions (not module or function docstring)
 
-5. **refactor** refactoring production code, Recommended to use these verbs:
+6. **refactor** refactoring production code, Recommended to use these verbs:
     - Remove unused code
     - Rename private variables, private functions and methods
     - Move functions to own module
@@ -30,20 +44,20 @@ These prefixes for commits is a work in progress. Suggestions are welcome.
     - Remove duplication, be dry
     - See also: https://sourcemaking.com/refactoring/refactorings
 
-6. **optimization** (small, medium, large)
+7. **optimization** (small, medium, large)
     - Remove redundancy or unnecessary calculations
     - Modifications that improves speed of the app
 
-7. **fix** - a bug fix
+8. **fix** - a bug fix
     - Fix something that is not working as expected
 
-8. **test** adding tests, refactoring test; no production code change
+9. **test** adding tests, refactoring test; no production code change
 
-9. **docs** 
+10. **docs** 
     - changes to documentation README
     - Writing docstrings or descriptions of modules, classes, functions, or methods
 
-10. **chore** updating build tasks, package manager configs, etc; no production code change
+11. **chore** updating build tasks, package manager configs, etc; no production code change
 
 
 # Commit Message
@@ -69,13 +83,3 @@ Resolves: #123
 See also: #456, #789
 ```
 
-Consider starting the commit message with an applicable emoji: 
-(taken from Atom contribution guide!)
-
-🎨 :art: when improving the format/structure of the code
-🐎 :racehorse: when improving performance
-📝 :memo: when writing docs
-🐛 :bug: when fixing a bug
-🔥 :fire: when removing code or files
-✅ :white_check_mark: when adding tests
-👕 :shirt: when removing linter warnings
