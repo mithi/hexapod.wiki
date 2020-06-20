@@ -1,18 +1,6 @@
 # Prefixes for commits
 These prefixes for commits is a work in progress. Suggestions are welcome.
 
-## Commit Emojis!
-Consider starting the commit message with an applicable emoji: 
-(taken from Atom contribution guide!)
-
-- 🎨 :art: when improving the format/structure of the code
-- 🐎 :racehorse: when improving performance
-- 📝 :memo: when writing docs
-- 🐛 :bug: when fixing a bug
-- 🔥 :fire: when removing code or files
-- ✅ :white_check_mark: when adding tests
-
-
 1. **api-breaking / change-behavior**
 
     - Rename public functions
@@ -58,6 +46,17 @@ Consider starting the commit message with an applicable emoji:
     - Writing docstrings or descriptions of modules, classes, functions, or methods
 
 11. **chore** updating build tasks, package manager configs, etc; no production code change
+
+## Commit Emojis!
+Consider starting the commit message with an applicable emoji: 
+(taken from Atom contribution guide!)
+
+- 🎨 :art: when improving the format/structure of the code
+- 🐎 :racehorse: when improving performance
+- 📝 :memo: when writing docs
+- 🐛 :bug: when fixing a bug
+- 🔥 :fire: when removing code or files
+- ✅ :white_check_mark: when adding tests
 
 
 # Commit Message
