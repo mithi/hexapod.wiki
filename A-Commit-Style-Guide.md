@@ -28,6 +28,7 @@ These prefixes for commits is a work in progress. Suggestions are welcome.
     - Move functions to own module
     - Rearrange relative positions of functions or blocks of code within the same file
     - Extract method move some code from a large function to a helper function
+    - Reduce cognitive complexity of blocks of codes
     - Reimplement the same thing, but function is now is more readable ( not necessarily faster) 
     - Remove duplication, be dry
     - See also: https://sourcemaking.com/refactoring/refactorings
