@@ -33,7 +33,7 @@ These prefixes for commits is a work in progress. Suggestions are welcome.
     - Remove duplication, be dry
     - See also: https://sourcemaking.com/refactoring/refactorings
 
-7. **optimization** (small, medium, large)
+7. **optimize** (small, medium, large)
     - Remove redundancy or unnecessary calculations
     - Modifications that improves speed of the app
 
