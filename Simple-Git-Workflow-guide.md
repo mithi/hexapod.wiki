@@ -37,7 +37,7 @@
 
 If somebody else's (or yours) changes were merged to the main repo and you want your local repo to reflect them, do:
 
- - Fetch the changes from upstream: `git fetch upstream`
+ - Fetch the changes from upstream: `git fetch`
  - Go to your local master branch: `git checkout master`
  - Rebase it: `git rebase upstream/master`
  - Push your local master to your GitHub: `git push origin master`
