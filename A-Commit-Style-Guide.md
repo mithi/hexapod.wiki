@@ -15,7 +15,7 @@ These prefixes for commits is a work in progress. Suggestions are welcome.
 3. **minor-feat** a small enhancement
     - functional: Small changes in functionality, new small utility functions
 
-4. **page-design** 
+4. **style / page-design** 
     - changes in how the page looks, UI, css, etc
 
 5. **prettier / format** 
