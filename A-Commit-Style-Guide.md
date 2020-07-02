@@ -10,19 +10,19 @@ These prefixes for commits is a work in progress. Suggestions are welcome.
     - Remove existing properties of objects
 
 2. **major-feat** a large feature that's user facing
-    - functional: Adding new functionality for the app
+    - functional: Add new functionality for the app
 
 3. **minor-feat** a small enhancement
-    - functional: Small changes in functionality, new small utility functions
+    - functional: Add Small changes in functionality, new small utility functions
 
 4. **style / page-design** 
-    - changes in how the page looks, UI, css, etc
+    - Apply changes in how the page looks, UI, css, etc
 
 5. **prettier / format** 
     - Fix formatting for consistency, add missing semi colons, etc
     - Add comments within functions (not module or function docstring)
 
-6. **refactor** refactoring production code, Recommended to use these verbs:
+6. **refactor** (of production code) Recommended to use these verbs:
     - Remove unused code
     - Rename private variables, private functions and methods
     - Move functions to own module
@@ -35,16 +35,17 @@ These prefixes for commits is a work in progress. Suggestions are welcome.
 
 7. **optimize** (small, medium, large)
     - Remove redundancy or unnecessary calculations
-    - Modifications that improves speed of the app
+    - Apply modifications that improve speed of the app
 
 8. **fix** a bug fix
     - Fix something that is not working as expected
 
-9. **test** adding tests, refactoring test; no production code change
+9. **test** 
+    - Tests, refactored tests, no production code change
 
 10. **docs** 
-    - changes to documentation README
-    - Writing docstrings or descriptions of modules, classes, functions, or methods
+    - Change in documentation or README
+    - Write / Update docstrings or descriptions of modules, classes, functions, or methods
 
 11. **chore** updating build tasks, package manager configs, etc; no production code change
 
